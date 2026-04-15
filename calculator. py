@@ -1,0 +1,16 @@
+python
+
+num1 = float(input("Enter first number : ")
+num2 = float(input("Enter Second number : ")
+
+op = input(operation + - * / : ")
+if op == "+" :
+  print(num1 + num2)
+elif op == "*" :
+  print(num1 * num2)
+elif op == "-" :
+  print(num1 - num2)
+elif op == "/" :
+  print(num1 / num2)
+else :
+  print("Error")
